@@ -45,7 +45,7 @@ code{font-family:Consolas,Menlo,monospace;font-size:14px;background:var(--blue-s
 <nav><a href="./">Главная</a><a href="privacy.html">Конфиденциальность</a><a href="terms.html">Условия</a><a href="support.html">Поддержка</a></nav></header>
 
 <h1>Политика конфиденциальности</h1>
-<p class="cap">Редакция от 16 октября 2026</p>
+<p class="cap">Редакция от 30 декабря 2026</p>
 <p>Эта политика описывает, как дополнение «Конструктор анкет» для Google Docs (далее «дополнение») получает доступ к данным пользователей Google, использует, хранит и передает их.</p>
 
 <h3>Какие данные получает дополнение</h3>
@@ -61,7 +61,8 @@ code{font-family:Consolas,Menlo,monospace;font-size:14px;background:var(--blue-s
 <p>Только для работы панели: чтобы проверить анкету, показать подсказки и ошибки, а также изменить документ по действию пользователя (вставить вопрос, перенумеровать вопросы, добавить условие). Дополнение не меняет документ без действия пользователя.</p>
 
 <h3>Где данные хранятся</h3>
-<p>У дополнения нет своих серверов и баз данных. Его код выполняется в Google Apps Script в аккаунте пользователя. Единственное, что дополнение сохраняет: в свойствах самого документа хранятся тексты вариантов ответа, на которые ссылаются условия анкеты, чтобы замечать, если после правки условие стало указывать на другой ответ. Эти данные остаются внутри документа и удаляются вместе с ним.</p>
+<p>У дополнения нет серверов и баз данных, которые получают или хранят данные пользователей. Его код выполняется в Google Apps Script в аккаунте пользователя. В свойствах самого документа хранятся тексты вариантов ответа, на которые ссылаются условия анкеты, чтобы замечать, если после правки условие стало указывать на другой ответ. Эти данные остаются внутри документа и удаляются вместе с ним. В браузере пользователя панель ничего не сохраняет.</p>
+<p>Если вы выключаете снежинки, дополнение запоминает этот выбор в ваших личных настройках Google Apps Script. Настройка действует для всех ваших анкет. Когда вы снова включаете снежинки, дополнение удаляет эту запись.</p>
 
 <h3>Передача данных</h3>
 <p>Дополнение никому не передает данные пользователей, включая разработчика. В нем нет аналитики, рекламы, файлов cookie и запросов к внешним сервисам.</p>
@@ -77,7 +78,7 @@ code{font-family:Consolas,Menlo,monospace;font-size:14px;background:var(--blue-s
 
 <section class="en" id="en" lang="en">
 <h1>Privacy Policy</h1>
-<p class="cap">Last updated October 16, 2026</p>
+<p class="cap">Last updated December 30, 2026</p>
 <p>This policy describes how the Konstruktor anket (Questionnaire Builder) add-on for Google Docs (the "add-on") accesses, uses, stores and shares Google user data.</p>
 <h3>Data the add-on accesses</h3>
 <ul>
@@ -90,7 +91,8 @@ code{font-family:Consolas,Menlo,monospace;font-size:14px;background:var(--blue-s
 <h3>How data is used</h3>
 <p>Only to provide the sidebar features: checking the questionnaire, showing hints and errors, and changing the document when the user asks (inserting a question, renumbering questions, adding a condition). The add-on does not change the document without a user action.</p>
 <h3>Where data is stored</h3>
-<p>The add-on has no servers or databases. Its code runs in Google Apps Script in the user's account. The only data it saves is stored in the document's own properties: the texts of answer options referenced by the questionnaire's conditions, used to detect when an edit makes a condition point to a different answer. This data stays inside the document and is deleted with it.</p>
+<p>The add-on has no servers or databases that receive or store user data. Its code runs in Google Apps Script in the user's account. It saves the text of answer options referenced by the questionnaire's conditions in the document's own properties to detect when an edit makes a condition point to a different answer. This data stays inside the document and is deleted with it. The sidebar stores nothing in the user's browser.</p>
+<p>If you turn off snowflakes, the add-on saves that preference in your Google Apps Script user properties. It applies to all your questionnaires. Turning snowflakes back on deletes this preference.</p>
 <h3>Sharing</h3>
 <p>The add-on does not share user data with anyone, including the developer. It has no analytics, advertising, cookies or requests to external services.</p>
 <h3>Google API Services User Data Policy</h3>
